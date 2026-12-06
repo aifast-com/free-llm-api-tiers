@@ -1,6 +1,6 @@
 # Free AI API tiers and free LLM credits, checked against official pages
 
-Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-04. Limits change at any time, so open the official page before you rely on one.
+Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-06. Limits change at any time, so open the official page before you rely on one.
 
 Only official free tiers, trials and self-hosting: no shared keys, shared accounts, bulk sign-ups or limit bypasses.
 
@@ -95,6 +95,36 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Official:** [https://ollama.com/pricing](https://ollama.com/pricing)
 - **Checked:** 2026-12-04
 
+### SambaNova Cloud
+
+- **What you get:** A Free Tier on accounts with no payment method linked
+- **Limits:** Example, gpt-oss-120b: 20 requests/min, 20 requests/day, 200000 tokens/day
+- **Card:** Not needed: the Free Tier applies when no payment method is linked
+- **Phone:** Not stated on the official pages we read
+- **Watch out:** All models are preview models for evaluation and experimentation, not production, and may be removed at short notice
+- **Official:** [https://docs.sambanova.ai/docs/en/models/rate-limits](https://docs.sambanova.ai/docs/en/models/rate-limits)
+- **Checked:** 2026-12-06
+
+### Vercel AI Gateway
+
+- **What you get:** $5 of AI Gateway credit included every month on the free tier
+- **Limits:** A subset of models only; lower per-model rate limits (429 when exceeded); the credit starts with your first request
+- **Card:** Not stated on the official pages we read
+- **Phone:** Not stated on the official pages we read
+- **Watch out:** Buying credits moves your team to the paid tier
+- **Official:** [https://vercel.com/docs/ai-gateway/pricing](https://vercel.com/docs/ai-gateway/pricing)
+- **Checked:** 2026-12-06
+
+### Voyage AI (embeddings and rerank)
+
+- **What you get:** The first 200 million tokens free on voyage-4 embedding models, per account
+- **Limits:** One-time per account, then billed per token; rerank-3 also has 200 million free tokens
+- **Card:** Not needed for the free tokens; adding one raises rate limits and the free tokens still apply
+- **Phone:** Not stated on the official pages we read
+- **Watch out:** Embeddings and reranking only, no chat models
+- **Official:** [https://docs.voyageai.com/docs/pricing](https://docs.voyageai.com/docs/pricing)
+- **Checked:** 2026-12-06
+
 ## Trials and one-time credits
 
 ### Cerebras
@@ -124,6 +154,15 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Official:** [https://www.siliconflow.com/pricing](https://www.siliconflow.com/pricing)
 - **Checked:** 2026-12-04
+
+### AI21 (Jamba models)
+
+- **What you get:** $10 in trial credits
+- **Limits:** Valid for 7 days
+- **Card:** Not needed
+- **Phone:** Not stated on the official pages we read
+- **Official:** [https://www.ai21.com/pricing/](https://www.ai21.com/pricing/)
+- **Checked:** 2026-12-06
 
 ## On many old lists, but retired or not free for API use
 
