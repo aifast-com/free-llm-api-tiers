@@ -1,6 +1,6 @@
 # Free AI API tiers and free LLM credits, checked against official pages
 
-Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-06. Limits change at any time, so open the official page before you rely on one.
+Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-07. Limits change at any time, so open the official page before you rely on one.
 
 Only official free tiers, trials and self-hosting: no shared keys, shared accounts, bulk sign-ups or limit bypasses.
 
@@ -163,6 +163,16 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Official:** [https://www.ai21.com/pricing/](https://www.ai21.com/pricing/)
 - **Checked:** 2026-12-06
+
+### Google Cloud Free Trial
+
+- **What you get:** $300 Welcome credit for new Google Cloud accounts
+- **Limits:** Valid for 90 days
+- **Card:** Needed: a credit card or other payment method; some countries also verify a bank account
+- **Phone:** Not stated on the official pages we read
+- **Watch out:** For sign-ups or upgrades on or after November 16, 2026 the $300 can't pay for Gemini platform (Vertex AI) services, and it never covers Gemini API costs in AI Studio. For free Gemini, use the AI Studio free tier instead.
+- **Official:** [https://docs.cloud.google.com/free/docs/free-cloud-features](https://docs.cloud.google.com/free/docs/free-cloud-features)
+- **Checked:** 2026-12-07
 
 ## On many old lists, but retired or not free for API use
 
