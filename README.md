@@ -125,6 +125,16 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Official:** [https://docs.voyageai.com/docs/pricing](https://docs.voyageai.com/docs/pricing)
 - **Checked:** 2026-12-06
 
+### Modal
+
+- **What you get:** $30 of free credits every month on the $0 Starter plan
+- **Limits:** Usable for compute and Modal's model APIs; Starter allows 250 containers and 10 GPUs at once; usage beyond the credits is billed
+- **Card:** Required: a payment method on file to use Modal
+- **Phone:** Not stated on the official pages we read
+- **Watch out:** You are auto-charged monthly for usage beyond the credits; set a spend budget
+- **Official:** [https://modal.com/pricing](https://modal.com/pricing)
+- **Checked:** 2026-12-07
+
 ## Trials and one-time credits
 
 ### Cerebras
@@ -178,6 +188,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 
 - **Mistral:** Free mode has no API usage. You can create API keys, but model requests fail until you enable pay-as-you-go with prepaid credits or move to a Pro, Education or Team plan. ([source](https://docs.mistral.ai/admin/billing-usage/usage-limits), checked 2026-12-04)
 - **Together AI:** No free trial: a minimum $15 credit purchase is required. ([source](https://docs.together.ai/docs/billing-credits), checked 2026-12-04)
+- **Chutes:** No free tier at this time: you top up your account to get started. ([source](https://chutes.ai/pricing), checked 2026-12-07)
 - **Hugging Face Inference Providers:** Monthly credits for free users: None. Buy credits or upgrade to PRO. ([source](https://huggingface.co/docs/inference-providers/pricing), checked 2026-12-04)
 - **GitHub Models:** Retired: fully retired as of July 30, 2026. ([source](https://docs.github.com/en/github-models), checked 2026-12-04)
 
