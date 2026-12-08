@@ -1,6 +1,6 @@
 # Free AI API tiers and free LLM credits, checked against official pages
 
-Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-07. Limits change at any time, so open the official page before you rely on one.
+Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-08. Limits change at any time, so open the official page before you rely on one.
 
 Only official free tiers, trials and self-hosting: no shared keys, shared accounts, bulk sign-ups or limit bypasses.
 
@@ -191,5 +191,15 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Chutes:** No free tier at this time: you top up your account to get started. ([source](https://chutes.ai/pricing), checked 2026-12-07)
 - **Hugging Face Inference Providers:** Monthly credits for free users: None. Buy credits or upgrade to PRO. ([source](https://huggingface.co/docs/inference-providers/pricing), checked 2026-12-04)
 - **GitHub Models:** Retired: fully retired as of July 30, 2026. ([source](https://docs.github.com/en/github-models), checked 2026-12-04)
+
+## Recent changes, from official changelogs
+
+### Gemini API: old model names now route to newer models
+
+Google's Gemini API changelog: since December 1, 2026, API requests to gemini-2.5-flash automatically route to gemini-3.5-flash-lite, and requests to gemini-2.5-pro route to gemini-3.8-flash; gemini-2.5-flash-lite is not deprecated and remains available. From December 15, 2026, Gemini 4 Argon can no longer be selected in Google AI Studio and API requests to gemini-4-argon route to gemini-4-carbon.
+
+- **Official page:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **The page says:** “Effective December 1, 2026, API requests to gemini-2.5-flash automatically route to gemini-3.5-flash-lite” / “API requests to gemini-2.5-pro automatically route to gemini-3.8-flash” / “gemini-2.5-flash-lite is not deprecated and remains available through the API” / “Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio” / “All API requests to gemini-4-argon will automatically route to gemini-4-carbon”
+- **Checked:** 2026-12-08
 
 Corrections and updates: [join the channel](https://t.me/+NIpC1LxUO6xjMTQ1)
