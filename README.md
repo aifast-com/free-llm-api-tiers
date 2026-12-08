@@ -135,6 +135,16 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Official:** [https://modal.com/pricing](https://modal.com/pricing)
 - **Checked:** 2026-12-07
 
+### AssemblyAI (speech-to-text)
+
+- **What you get:** A free tier for its speech-to-text API
+- **Limits:** Up to 185 hours of pre-recorded and up to 333 hours of streaming transcription
+- **Card:** Not needed
+- **Phone:** Not stated on the official pages we read
+- **Watch out:** Speech and audio models only, then pay-as-you-go
+- **Official:** [https://www.assemblyai.com/pricing](https://www.assemblyai.com/pricing)
+- **Checked:** 2026-12-08
+
 ## Trials and one-time credits
 
 ### Cerebras
@@ -173,6 +183,16 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Official:** [https://www.ai21.com/pricing/](https://www.ai21.com/pricing/)
 - **Checked:** 2026-12-06
+
+### Deepgram (speech-to-text, text-to-speech)
+
+- **What you get:** $200 in free credit
+- **Limits:** No expiration, no minimums; then pay-as-you-go
+- **Card:** Not needed
+- **Phone:** Not stated on the official pages we read
+- **Watch out:** Speech, voice agent and audio models only
+- **Official:** [https://deepgram.com/pricing](https://deepgram.com/pricing)
+- **Checked:** 2026-12-08
 
 ### Google Cloud Free Trial
 
