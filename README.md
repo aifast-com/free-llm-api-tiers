@@ -222,4 +222,20 @@ Google's Gemini API changelog: since December 1, 2026, API requests to gemini-2.
 - **The page says:** “Effective December 1, 2026, API requests to gemini-2.5-flash automatically route to gemini-3.5-flash-lite” / “API requests to gemini-2.5-pro automatically route to gemini-3.8-flash” / “gemini-2.5-flash-lite is not deprecated and remains available through the API” / “Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio” / “All API requests to gemini-4-argon will automatically route to gemini-4-carbon”
 - **Checked:** 2026-12-13
 
+### Gemini API: newest image model has no free tier
+
+Google's Gemini API changelog: Gemini Nano Banana 3 (gemini-nano-banana-3), generally available since December 8, 2026, runs on the paid tier only (no Free tier). The earlier gemini-nano-banana-2.1 remains available with no announced shutdown date.
+
+- **Official page:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **The page says:** “Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA)” / “on the paid tier (no Free tier) for image generation and editing” / “December 8, 2026” / “gemini-nano-banana-2.1 remains available with no announced shutdown date”
+- **Checked:** 2026-12-13
+
+### Gemini API: Lyria RealTime shuts down December 15
+
+Google's Gemini API changelog: lyria-realtime-exp, the only model on the Live Music API, shuts down on December 15, 2026. API requests won't automatically reroute: Live Music sessions will fail with WebSocket close errors and REST calls will return HTTP 4xx errors. There is no drop-in real-time streaming replacement; for non-real-time music Google points to lyria-3.5 or lyria-3-clip-preview.
+
+- **Official page:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **The page says:** “lyria-realtime-exp is deprecated and will shut down on December 15, 2026” / “API requests won't automatically reroute” / “Live Music sessions will fail with WebSocket close errors, and REST calls to lyria-realtime-exp will return HTTP 4xx errors” / “lyria-realtime-exp is the only model on the Live Music API” / “There is no drop-in real-time streaming replacement” / “use the lyria-3.5 or lyria-3-clip-preview models” / “Remove or disable Live Music API and live.music.connect calls before December 15, 2026”
+- **Checked:** 2026-12-13
+
 Corrections and updates: [join the channel](https://t.me/+NIpC1LxUO6xjMTQ1)
