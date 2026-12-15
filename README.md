@@ -1,6 +1,6 @@
 # Free AI API tiers and free LLM credits, checked against official pages
 
-Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-13. Limits change at any time, so open the official page before you rely on one.
+Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-15. Limits change at any time, so open the official page before you rely on one.
 
 Only official free tiers, trials and self-hosting: no shared keys, shared accounts, bulk sign-ups or limit bypasses.
 
@@ -21,11 +21,11 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 ### Groq
 
 - **What you get:** Free plan API access to open models
-- **Limits:** Example, openai/gpt-oss-120b: 30 requests/min, 1K requests/day, 8K tokens/min, 200K tokens/day
+- **Limits:** Example, openai/gpt-oss-120b: 10 requests/min, 100 requests/day, 8K tokens/min, 200K tokens/day
 - **Card:** Needed to upgrade to the paid Developer tier; the pages we read do not ask for one on the free tier
 - **Phone:** Not stated on the official pages we read
 - **Official:** [https://console.groq.com/docs/rate-limits](https://console.groq.com/docs/rate-limits)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-15
 
 ### Cloudflare Workers AI
 
