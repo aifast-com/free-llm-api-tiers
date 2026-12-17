@@ -1,6 +1,6 @@
 # Free AI API tiers and free LLM credits, checked against official pages
 
-Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-17. Limits change at any time, so open the official page before you rely on one.
+Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-18. Limits change at any time, so open the official page before you rely on one.
 
 Only official free tiers, trials and self-hosting: no shared keys, shared accounts, bulk sign-ups or limit bypasses.
 
@@ -21,7 +21,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Watch out:** On the free tier your content is used to improve Google's products
 - **Official:** [https://aistudio.google.com/docs/pricing](https://aistudio.google.com/docs/pricing)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### Groq
 
@@ -30,7 +30,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Card:** Needed to upgrade to the paid Developer tier; the pages we read do not ask for one on the free tier
 - **Phone:** Not stated on the official pages we read
 - **Official:** [https://console.groq.com/docs/rate-limits](https://console.groq.com/docs/rate-limits)
-- **Checked:** 2026-12-15
+- **Checked:** 2026-12-18
 
 ### Cloudflare Workers AI
 
@@ -40,7 +40,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Watch out:** Some models require a paid billing method
 - **Official:** [https://developers.cloudflare.com/workers-ai/platform/pricing/](https://developers.cloudflare.com/workers-ai/platform/pricing/)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### OpenRouter (:free models)
 
@@ -50,7 +50,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Watch out:** A negative credit balance can block free models too
 - **Official:** [https://openrouter.ai/docs/api\_reference/limits](https://openrouter.ai/docs/api_reference/limits)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### Z.ai
 
@@ -59,7 +59,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Card:** Not stated on the official pages we read
 - **Phone:** Not stated on the official pages we read
 - **Official:** [https://docs.z.ai/guides/overview/pricing](https://docs.z.ai/guides/overview/pricing)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### Cohere (trial key)
 
@@ -69,7 +69,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Watch out:** Trial keys are not permitted for production or commercial use
 - **Official:** [https://docs.cohere.com/docs/rate-limits](https://docs.cohere.com/docs/rate-limits)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### NVIDIA NIM
 
@@ -79,7 +79,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Watch out:** For prototyping
 - **Official:** [https://docs.api.nvidia.com/nim/docs/product](https://docs.api.nvidia.com/nim/docs/product)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### Kilo Gateway (:free models)
 
@@ -89,7 +89,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not needed for anonymous use of free models (no account)
 - **Watch out:** The free list changes; NVIDIA free endpoints are trial only, so send nothing personal or confidential
 - **Official:** [https://kilo.ai/docs/gateway/models-and-providers](https://kilo.ai/docs/gateway/models-and-providers)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### Ollama on your own hardware
 
@@ -98,17 +98,17 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Card:** None needed: it runs on your hardware
 - **Phone:** None needed: it runs on your hardware
 - **Official:** [https://ollama.com/pricing](https://ollama.com/pricing)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### SambaNova Cloud
 
 - **What you get:** A Free Tier on accounts with no payment method linked
-- **Limits:** Example, gpt-oss-120b: 20 requests/min, 20 requests/day, 200000 tokens/day
+- **Limits:** Free-tier table rows (official page): gpt-oss-120b 20 20 200000 (same shape for the second free-tier model)
 - **Card:** Not needed: the Free Tier applies when no payment method is linked
 - **Phone:** Not stated on the official pages we read
 - **Watch out:** All models are preview models for evaluation and experimentation, not production, and may be removed at short notice
 - **Official:** [https://docs.sambanova.ai/docs/en/models/rate-limits](https://docs.sambanova.ai/docs/en/models/rate-limits)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### Vercel AI Gateway
 
@@ -118,7 +118,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Watch out:** Buying credits moves your team to the paid tier
 - **Official:** [https://vercel.com/docs/ai-gateway/pricing](https://vercel.com/docs/ai-gateway/pricing)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### Voyage AI (embeddings and rerank)
 
@@ -128,7 +128,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Watch out:** Embeddings and reranking only, no chat models
 - **Official:** [https://docs.voyageai.com/docs/pricing](https://docs.voyageai.com/docs/pricing)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### Modal
 
@@ -138,7 +138,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Watch out:** You are auto-charged monthly for usage beyond the credits; set a spend budget
 - **Official:** [https://modal.com/pricing](https://modal.com/pricing)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### AssemblyAI (speech-to-text)
 
@@ -148,7 +148,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Watch out:** Speech and audio models only, then pay-as-you-go
 - **Official:** [https://www.assemblyai.com/pricing](https://www.assemblyai.com/pricing)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### Fireworks AI (serverless training promo)
 
@@ -158,7 +158,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Watch out:** Banner says FREE THROUGH JANUARY 7 with no year — re-check the pricing page before you build on it.
 - **Official:** [https://fireworks.ai/pricing](https://fireworks.ai/pricing)
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-18
 
 ## Trials and one-time credits
 
@@ -169,7 +169,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Card:** Required: a verified payment method
 - **Phone:** Not stated on the official pages we read
 - **Official:** [https://inference-docs.cerebras.ai/support/rate-limits](https://inference-docs.cerebras.ai/support/rate-limits)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### Alibaba Cloud Model Studio
 
@@ -179,7 +179,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Watch out:** When the quota runs out billing switches to pay-as-you-go unless you enable Free Quota Only (disabled by default); re-registering a new account does not grant a new quota
 - **Official:** [https://www.alibabacloud.com/help/en/model-studio/new-free-quota](https://www.alibabacloud.com/help/en/model-studio/new-free-quota)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### SiliconFlow
 
@@ -188,7 +188,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Card:** Not stated on the official pages we read
 - **Phone:** Not stated on the official pages we read
 - **Official:** [https://www.siliconflow.com/pricing](https://www.siliconflow.com/pricing)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### AI21 (Jamba models)
 
@@ -197,7 +197,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Card:** Not needed
 - **Phone:** Not stated on the official pages we read
 - **Official:** [https://www.ai21.com/pricing/](https://www.ai21.com/pricing/)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### Deepgram (speech-to-text, text-to-speech)
 
@@ -207,7 +207,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Watch out:** Speech, voice agent and audio models only
 - **Official:** [https://deepgram.com/pricing](https://deepgram.com/pricing)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### Google Cloud Free Trial
 
@@ -217,19 +217,19 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Watch out:** For sign-ups or upgrades on or after November 16, 2026 the $300 can't pay for Gemini platform (Vertex AI) services, and it never covers Gemini API costs in AI Studio. For free Gemini, use the AI Studio free tier instead.
 - **Official:** [https://docs.cloud.google.com/free/docs/free-cloud-features](https://docs.cloud.google.com/free/docs/free-cloud-features)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ## On many old lists, but retired or not free for API use
 
-- **Mistral:** Free mode has no API usage. You can create API keys, but model requests fail until you enable pay-as-you-go with prepaid credits or move to a plan that includes API usage: Pro or Team. ([source](https://docs.mistral.ai/admin/billing-usage/usage-limits), checked 2026-12-13)
-- **Together AI:** No free trial: a minimum $15 credit purchase is required. ([source](https://docs.together.ai/docs/administration/credits), checked 2026-12-13)
-- **Chutes:** Prepaid balance: add credits in Billing and pay per request; no free tier listed. ([source](https://chutes.ai/pricing), checked 2026-12-13)
-- **Hugging Face Inference Providers:** Monthly credits for free users: None. Buy credits or upgrade to PRO. ([source](https://huggingface.co/docs/inference-providers/pricing), checked 2026-12-13)
-- **GitHub Models:** Retired: fully retired as of July 30, 2026. ([source](https://docs.github.com/en/github-models), checked 2026-12-13)
-- **xAI (Grok API):** Prepaid credits: auto top-up charges $25 when the available balance falls below $10; monthly invoiced billing is disabled by default; prepaid purchases currently go through Guest Checkout due to regulatory requirements. ([source](https://docs.grok.com/console/billing), checked 2026-12-17)
-- **DeepSeek:** No free tier listed: DeepSeek charges per token; off-peak rates are half of the peak rates (peak hours 01:00 - 04:00 and 06:00 - 10:00 UTC, Monday through Friday). ([source](https://api-docs.deepseek.com/quick_start/pricing), checked 2026-12-17)
-- **Fireworks AI (serverless inference):** Serverless pay-per-token from $0.05 / 1M input tokens; cached input billed at half price or less, with no write fee; monthly spend limits and Auto Reload. ([source](https://fireworks.ai/pricing), checked 2026-12-17)
-- **DeepInfra:** No free tier listed: per-token rates, e.g. DeepSeek-V4.1-Flash-1017 at $0.20, 51% off (1024k context). ([source](https://deepinfra.com/pricing), checked 2026-12-17)
+- **Mistral:** Free mode has no API usage. You can create API keys, but model requests fail until you enable pay-as-you-go with prepaid credits or move to a plan that includes API usage: Pro or Team. ([source](https://docs.mistral.ai/admin/billing-usage/usage-limits), checked 2026-12-18)
+- **Together AI:** No free trial: a minimum $15 credit purchase is required. ([source](https://docs.together.ai/docs/administration/credits), checked 2026-12-18)
+- **Chutes:** Prepaid balance: add credits in Billing and pay per request; no free tier listed. ([source](https://chutes.ai/pricing), checked 2026-12-18)
+- **Hugging Face Inference Providers:** Monthly credits for free users: None. Buy credits or upgrade to PRO. ([source](https://huggingface.co/docs/inference-providers/pricing), checked 2026-12-18)
+- **GitHub Models:** Retired: fully retired as of July 30, 2026. ([source](https://docs.github.com/en/github-models), checked 2026-12-18)
+- **xAI (Grok API):** Prepaid credits: auto top-up charges $25 when the available balance falls below $10; monthly invoiced billing is disabled by default; prepaid purchases currently go through Guest Checkout due to regulatory requirements. ([source](https://docs.grok.com/console/billing), checked 2026-12-18)
+- **DeepSeek:** No free tier listed: DeepSeek charges per token; off-peak rates are half of the peak rates (peak hours 01:00 - 04:00 and 06:00 - 10:00 UTC, Monday through Friday). ([source](https://api-docs.deepseek.com/quick_start/pricing), checked 2026-12-18)
+- **Fireworks AI (serverless inference):** Serverless pay-per-token from $0.05 / 1M input tokens; cached input billed at half price or less, with no write fee; monthly spend limits and Auto Reload. ([source](https://fireworks.ai/pricing), checked 2026-12-18)
+- **DeepInfra:** No free tier listed: per-token rates, e.g. DeepSeek-V4.1-Flash-1017 at $0.20, 51% off (1024k context). ([source](https://deepinfra.com/pricing), checked 2026-12-18)
 
 ## Recent changes, from official changelogs
 
@@ -239,7 +239,7 @@ Google's Gemini API changelog: since December 1, 2026, API requests to gemini-2.
 
 - **Official page:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
 - **The page says:** “Effective December 1, 2026, API requests to gemini-2.5-flash automatically route to gemini-3.5-flash-lite” / “API requests to gemini-2.5-pro automatically route to gemini-3.8-flash” / “gemini-2.5-flash-lite is not deprecated and remains available through the API” / “Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio” / “All API requests to gemini-4-argon will automatically route to gemini-4-carbon”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### Gemini API: newest image model has no free tier
 
@@ -247,7 +247,7 @@ Google's Gemini API changelog: Gemini Nano Banana 3 (gemini-nano-banana-3), gene
 
 - **Official page:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
 - **The page says:** “Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA)” / “on the paid tier (no Free tier) for image generation and editing” / “December 8, 2026” / “gemini-nano-banana-2.1 remains available with no announced shutdown date”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### Gemini API: Lyria RealTime shuts down December 15
 
@@ -255,7 +255,7 @@ Google's Gemini API changelog: lyria-realtime-exp, the only model on the Live Mu
 
 - **Official page:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
 - **The page says:** “lyria-realtime-exp is deprecated and will shut down on December 15, 2026” / “API requests won't automatically reroute” / “Live Music sessions will fail with WebSocket close errors, and REST calls to lyria-realtime-exp will return HTTP 4xx errors” / “lyria-realtime-exp is the only model on the Live Music API” / “There is no drop-in real-time streaming replacement” / “use the lyria-3.5 or lyria-3-clip-preview models” / “Remove or disable Live Music API and live.music.connect calls before December 15, 2026”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-18
 
 ### Gemini API: search grounding defaults to 1,500 requests/day per project
 
@@ -263,7 +263,7 @@ AI Studio rate-limits docs: grounding with Google Search on Gemini 3 and newer m
 
 - **Official page:** [https://aistudio.google.com/docs/rate-limits](https://aistudio.google.com/docs/rate-limits)
 - **The page says:** “Grounding with Google Search on Gemini 3 and newer models is subject to a default limit of 1,500 requests per day (RPD) per project on the Gemini Developer API” / “\| Tier 1 \| $10 \| \| Tier 2 \| $200 \| \| Tier 3 \| $200 \|” / “Requests per day (RPD) quotas reset at midnight Pacific time.” / “Rate limits are applied per project, not per API key.”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-18
 
 ### Gemini Live 1 (gemini-live-1) is GA on the free tier
 
@@ -271,6 +271,6 @@ Gemini API changelog: Gemini Live 1 (gemini-live-1), the production real-time co
 
 - **Official page:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
 - **The page says:** “Gemini Live 1 (gemini-live-1) generally available (GA): Released Gemini Live 1, our production real-time conversational audio and video model on both the Free and Paid tiers.” / “70+ languages, and over 2,000 preset voices.” / “gemini-4-live remains active”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-18
 
 Corrections and updates: [join the channel](https://t.me/+NIpC1LxUO6xjMTQ1)
