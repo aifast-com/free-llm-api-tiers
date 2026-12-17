@@ -4,6 +4,11 @@ Every entry below was read on the vendor's own pages. "Not stated" means the pag
 
 Only official free tiers, trials and self-hosting: no shared keys, shared accounts, bulk sign-ups or limit bypasses.
 
+## What this page checks
+
+- Each entry below carries four checked fields: what you get, limits, whether a card or phone number is required, and the date we read the vendor's official page.
+- Retired or no-longer-free entries are listed separately, each with the official page that shows the change and the date we checked it.
+
 We re-check weekly and post changes in our Telegram channel: [Free LLM API](https://t.me/+NIpC1LxUO6xjMTQ1)
 
 ## Free tiers
