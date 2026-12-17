@@ -1,6 +1,6 @@
 # Free AI API tiers and free LLM credits, checked against official pages
 
-Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-15. Limits change at any time, so open the official page before you rely on one.
+Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-17. Limits change at any time, so open the official page before you rely on one.
 
 Only official free tiers, trials and self-hosting: no shared keys, shared accounts, bulk sign-ups or limit bypasses.
 
@@ -150,6 +150,16 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Official:** [https://www.assemblyai.com/pricing](https://www.assemblyai.com/pricing)
 - **Checked:** 2026-12-13
 
+### Fireworks AI (serverless training promo)
+
+- **What you get:** Free serverless training promo: Train Inkling 2 Small and GLM-5.3-Flash for free through January 7
+- **Limits:** Billed per 1M tokens you prefill, sample and train; repeated prefixes bill 80% off
+- **Card:** Not stated on the official pages we read
+- **Phone:** Not stated on the official pages we read
+- **Watch out:** Banner says FREE THROUGH JANUARY 7 with no year — re-check the pricing page before you build on it.
+- **Official:** [https://fireworks.ai/pricing](https://fireworks.ai/pricing)
+- **Checked:** 2026-12-17
+
 ## Trials and one-time credits
 
 ### Cerebras
@@ -212,10 +222,14 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 ## On many old lists, but retired or not free for API use
 
 - **Mistral:** Free mode has no API usage. You can create API keys, but model requests fail until you enable pay-as-you-go with prepaid credits or move to a plan that includes API usage: Pro or Team. ([source](https://docs.mistral.ai/admin/billing-usage/usage-limits), checked 2026-12-13)
-- **Together AI:** No free trial: a minimum $15 credit purchase is required. ([source](https://docs.together.ai/docs/billing-credits), checked 2026-12-13)
+- **Together AI:** No free trial: a minimum $15 credit purchase is required. ([source](https://docs.together.ai/docs/administration/credits), checked 2026-12-13)
 - **Chutes:** Prepaid balance: add credits in Billing and pay per request; no free tier listed. ([source](https://chutes.ai/pricing), checked 2026-12-13)
 - **Hugging Face Inference Providers:** Monthly credits for free users: None. Buy credits or upgrade to PRO. ([source](https://huggingface.co/docs/inference-providers/pricing), checked 2026-12-13)
 - **GitHub Models:** Retired: fully retired as of July 30, 2026. ([source](https://docs.github.com/en/github-models), checked 2026-12-13)
+- **xAI (Grok API):** Prepaid credits: auto top-up charges $25 when the available balance falls below $10; monthly invoiced billing is disabled by default; prepaid purchases currently go through Guest Checkout due to regulatory requirements. ([source](https://docs.grok.com/console/billing), checked 2026-12-17)
+- **DeepSeek:** No free tier listed: DeepSeek charges per token; off-peak rates are half of the peak rates (peak hours 01:00 - 04:00 and 06:00 - 10:00 UTC, Monday through Friday). ([source](https://api-docs.deepseek.com/quick_start/pricing), checked 2026-12-17)
+- **Fireworks AI (serverless inference):** Serverless pay-per-token from $0.05 / 1M input tokens; cached input billed at half price or less, with no write fee; monthly spend limits and Auto Reload. ([source](https://fireworks.ai/pricing), checked 2026-12-17)
+- **DeepInfra:** No free tier listed: per-token rates, e.g. DeepSeek-V4.1-Flash-1017 at $0.20, 51% off (1024k context). ([source](https://deepinfra.com/pricing), checked 2026-12-17)
 
 ## Recent changes, from official changelogs
 
@@ -242,5 +256,21 @@ Google's Gemini API changelog: lyria-realtime-exp, the only model on the Live Mu
 - **Official page:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
 - **The page says:** “lyria-realtime-exp is deprecated and will shut down on December 15, 2026” / “API requests won't automatically reroute” / “Live Music sessions will fail with WebSocket close errors, and REST calls to lyria-realtime-exp will return HTTP 4xx errors” / “lyria-realtime-exp is the only model on the Live Music API” / “There is no drop-in real-time streaming replacement” / “use the lyria-3.5 or lyria-3-clip-preview models” / “Remove or disable Live Music API and live.music.connect calls before December 15, 2026”
 - **Checked:** 2026-12-13
+
+### Gemini API: search grounding defaults to 1,500 requests/day per project
+
+AI Studio rate-limits docs: grounding with Google Search on Gemini 3 and newer models is subject to a default limit of 1,500 requests per day (RPD) per project on the Gemini Developer API; spend tiers run from $10 to $200; RPD quotas reset at midnight Pacific time and limits apply per project, not per API key.
+
+- **Official page:** [https://aistudio.google.com/docs/rate-limits](https://aistudio.google.com/docs/rate-limits)
+- **The page says:** “Grounding with Google Search on Gemini 3 and newer models is subject to a default limit of 1,500 requests per day (RPD) per project on the Gemini Developer API” / “\| Tier 1 \| $10 \| \| Tier 2 \| $200 \| \| Tier 3 \| $200 \|” / “Requests per day (RPD) quotas reset at midnight Pacific time.” / “Rate limits are applied per project, not per API key.”
+- **Checked:** 2026-12-17
+
+### Gemini Live 1 (gemini-live-1) is GA on the free tier
+
+Gemini API changelog: Gemini Live 1 (gemini-live-1), the production real-time conversational audio and video model, is generally available on both the Free and Paid tiers, with 70+ languages and over 2,000 preset voices.
+
+- **Official page:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **The page says:** “Gemini Live 1 (gemini-live-1) generally available (GA): Released Gemini Live 1, our production real-time conversational audio and video model on both the Free and Paid tiers.” / “70+ languages, and over 2,000 preset voices.” / “gemini-4-live remains active”
+- **Checked:** 2026-12-17
 
 Corrections and updates: [join the channel](https://t.me/+NIpC1LxUO6xjMTQ1)
