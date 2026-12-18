@@ -84,7 +84,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 ### Kilo Gateway (:free models)
 
 - **What you get:** Some models at no cost, usable without an account
-- **Limits:** Anonymous: 100 requests per hour per IP
+- **Limits:** Free model rate limits: per account when signed in, per IP address when anonymous
 - **Card:** Not needed for anonymous use of free models (no account)
 - **Phone:** Not needed for anonymous use of free models (no account)
 - **Watch out:** The free list changes; NVIDIA free endpoints are trial only, so send nothing personal or confidential
