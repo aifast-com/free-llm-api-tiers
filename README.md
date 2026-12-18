@@ -1,6 +1,6 @@
 # Free AI API tiers and free LLM credits, checked against official pages
 
-Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-17. Limits change at any time, so open the official page before you rely on one.
+Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-18. Limits change at any time, so open the official page before you rely on one.
 
 Only official free tiers, trials and self-hosting: no shared keys, shared accounts, bulk sign-ups or limit bypasses.
 
@@ -84,12 +84,12 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 ### Kilo Gateway (:free models)
 
 - **What you get:** Some models at no cost, usable without an account
-- **Limits:** Anonymous: 200 requests per hour per IP
+- **Limits:** Anonymous: 100 requests per hour per IP
 - **Card:** Not needed for anonymous use of free models (no account)
 - **Phone:** Not needed for anonymous use of free models (no account)
 - **Watch out:** The free list changes; NVIDIA free endpoints are trial only, so send nothing personal or confidential
 - **Official:** [https://kilo.ai/docs/gateway/models-and-providers](https://kilo.ai/docs/gateway/models-and-providers)
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-18
 
 ### Ollama on your own hardware
 
