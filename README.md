@@ -326,8 +326,8 @@ Gemini API changelog, December 11, 2026: starting January 12, 2027, cache writes
 Gemini API changelog, December 1, 2026: the introductory pricing period for Gemini 4 Carbon (gemini-4-carbon) and Gemini 4 Argon (gemini-4-argon) ended on November 30, 2026. Standard paid-tier rates are now $4.00 per 1M input tokens, $20.00 per 1M output tokens (including thinking tokens) and $0.20 per 1M cached input tokens.
 
 - **Official page:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
-- **The page says:** “The introductory pricing period for Gemini 4 Carbon (gemini-4-carbon) and Gemini 4 Argon (gemini-4-argon) ended on November 30, 2026. Standard paid-tier rates are now $4.00 per 1M input tokens, $20.00 per 1M output tokens (including thinking tokens), and $0.20 per 1M cached input tokens, with corresponding Batch, Flex, and Priority rates” / “Gemini 4 Argon deprecation: gemini-4-argon is deprecated. Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio. All API requests to gemini-4-argon will automatically route to gemini-4-carbon at Gemini 4 Carbon rates” / “December 1, 2026 {\#12-01-2026}”
-- **Checked:** 2026-12-17
+- **The page says:** “The introductory pricing period for Gemini Carbon (gemini-4-carbon) and Gemini 4 Argon (gemini-4-argon) ended on November 30, 2026.” / “Standard paid-tier rates are now $4.00 per 1M input tokens, $20.00 per 1M output tokens (including thinking tokens), and $0.20 per 1M cached input tokens, with corresponding Batch, Flex, and Priority rates” / “gemini-4-argon is deprecated and is no longer available to select in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon at Gemini Carbon rates” / “December 1, 2026 {\#12-01-2026}” / “December 15, 2026 {\#12-15-2026}”
+- **Checked:** 2026-12-18
 
 ### gemini-omni-1.1-flash deprecated; requests route to 1.2
 
@@ -352,5 +352,37 @@ Gemini API changelog, December 3, 2026: the Interactions API supports mid-conver
 - **Official page:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
 - **The page says:** “The Interactions API now supports system\_input steps (v1beta). Send new system instructions or update function tools (added\_tools and removed\_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the Interactions API” / “December 3, 2026 {\#12-03-2026}”
 - **Checked:** 2026-12-17
+
+### Gemini Helium is GA, free tier included
+
+Gemini API changelog, December 18, 2026: Gemini Helium (gemini-helium), successor to gemini-4-hydrogen, is generally available on both the free and paid tiers in Google AI Studio and the Gemini API (Interactions API and generateContent). It provides a unified 1M-token context window with a 64K-token per-request default and five configurable thinking levels (minimal, low, medium, high default, and xhigh).
+
+- **Official page:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **The page says:** “gemini-helium) on both the free and paid tiers in Google AI Studio and the Gemini API (across both the Interactions API and generateContent). Succeeding gemini-4-hydrogen” / “unified 1M-token context window (with a 64K-token per-request default), five configurable thinking levels (minimal for near-off thinking, low, medium, high default, and xhigh)” / “December 18, 2026 {\#12-18-2026}”
+- **Checked:** 2026-12-18
+
+### Automatic video processing mode ("auto")
+
+Gemini API changelog, December 18, 2026: generateContent gained a video processing mode "auto" (media\_processing="AUTO") so the server routes short clips through static processing and long videos through agentic processing without client-side duration checks. Supported Google GenAI SDK versions default to "auto" on gemini-helium.
+
+- **Official page:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **The page says:** “Added "auto" (media\_processing="AUTO" on generateContent) video processing so the server routes short clips through static processing and long videos through agentic processing without client-side duration checks” / “Supported Google GenAI SDK versions default to "auto" on gemini-helium” / “default "auto" video processing, and streamlined default PDF page-image extraction (page\_image only by default” / “December 18, 2026 {\#12-18-2026}”
+- **Checked:** 2026-12-18
+
+### Live Interactions API: WebRTC and WebSocket streaming
+
+Gemini API changelog, December 16, 2026: the Live Interactions API added real-time WebRTC (/v1beta/interactions/{id}:webrtc) and WebSocket (wss://generativelanguage.googleapis.com/v1beta/interactions/live) streaming with interaction-scoped ephemeral auth\_tokens, plus InteractionWebRTCTransport in @google/genai.
+
+- **Official page:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **The page says:** “Added real-time WebRTC (/v1beta/interactions/{id}:webrtc) and WebSocket (wss://generativelanguage.googleapis.com/v1beta/interactions/live) streaming with interaction-scoped ephemeral auth\_tokens and InteractionWebRTCTransport in @google/genai” / “Gemini Live Duplex 1 on v1beta via the Live Interactions API (WebRTC and WebSocket only; available on both the Free and Paid tiers with tiered concurrent-session caps, not for always-on applications). Listens, sees live 1 FPS camera or screen video, thinks asynchronously, and speaks on one continuous full-duplex timeline” / “December 16, 2026 {\#12-16-2026}”
+- **Checked:** 2026-12-18
+
+### Managed Agents Dashboard in Google AI Studio
+
+Gemini API changelog, December 8, 2026: Google AI Studio launched a Managed Agents Dashboard (Observe \> Agents) to observe, configure, trigger and debug API-deployed Gemini Managed Agents per Google Cloud project — inspect multi-turn Interactions (tool calls and token usage), edit configuration inline, manage Cron and Webhook triggers, browse /workspace files and verify outbound allowlists and bound credentials.
+
+- **Official page:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **The page says:** “Launched the Managed Agents Dashboard (Observe \> Agents) to observe, configure, trigger, and debug API-deployed Gemini Managed Agents per Google Cloud project” / “Inspect multi-turn Interactions (including tool calls and token usage), edit Configuration inline, manage Cron and Webhook Triggers (and run scheduled triggers on demand), browse /workspace files in Files & environment, and verify outbound allowlists and bound credentials in Network & credentials” / “December 8, 2026 {\#12-08-2026}”
+- **Checked:** 2026-12-18
 
 Corrections and updates: [join the channel](https://t.me/+NIpC1LxUO6xjMTQ1)
