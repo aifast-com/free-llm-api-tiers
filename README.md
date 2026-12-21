@@ -1,6 +1,6 @@
 # Free AI API tiers and free LLM credits, checked against official pages
 
-Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-18. Limits change at any time, so open the official page before you rely on one.
+Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-21. Limits change at any time, so open the official page before you rely on one.
 
 Only official free tiers, trials and self-hosting: no shared keys, shared accounts, bulk sign-ups or limit bypasses.
 
@@ -159,6 +159,60 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Watch out:** Banner says FREE THROUGH JANUARY 7 with no year — re-check the pricing page before you build on it.
 - **Official:** [https://fireworks.ai/pricing](https://fireworks.ai/pricing)
 - **Checked:** 2026-12-17
+
+### Exa (search API for AI)
+
+- **What you get:** Starter Free: $10 credits a month plus a $10 bonus on signup
+- **Limits:** Starter Free includes 10 Search QPS and up to 100 results per search; about 2,500 Lite searches per month
+- **Card:** No payment method required on Starter Free
+- **Phone:** Not stated on the official pages we read
+- **Official:** [https://exa.ai/pricing](https://exa.ai/pricing)
+- **Checked:** 2026-12-21
+
+### Firecrawl (web scraping API)
+
+- **What you get:** Free plan: 1,000 credits every month, refreshed monthly
+- **Limits:** Free plan covers 500 searches or 1,000 pages scraped with 2 concurrent requests
+- **Card:** No credit card required
+- **Phone:** Not stated on the official pages we read
+- **Official:** [https://www.firecrawl.dev/pricing](https://www.firecrawl.dev/pricing)
+- **Checked:** 2026-12-21
+
+### Jina Reader (URL -\> LLM text)
+
+- **What you get:** Every new API key comes with 10M free tokens
+- **Limits:** Free key: 100 RPM, 100K TPM per key; IP-based limit of 10,000 requests per 60 seconds
+- **Card:** Not stated on the official pages we read
+- **Phone:** Not stated on the official pages we read
+- **Official:** [https://jina.ai/reader](https://jina.ai/reader)
+- **Checked:** 2026-12-21
+
+### Tavily (search API for agents)
+
+- **What you get:** Free plan: 1,000 credits per month
+- **Limits:** Search and Extract on the free plan; no credit card required
+- **Card:** No credit card required
+- **Phone:** Not stated on the official pages we read
+- **Official:** [https://docs.tavily.com/documentation/api-credits](https://docs.tavily.com/documentation/api-credits)
+- **Checked:** 2026-12-21
+
+### Speechmatics (speech-to-text API)
+
+- **What you get:** Self-serve: start free with $100 in credits
+- **Limits:** Free tier: 2 concurrent Real-time sessions (paid self-serve: 50); first 1 million characters free (about 20 hours of speech); API access pauses once credits run out
+- **Card:** Not stated on the official pages we read
+- **Phone:** Not stated on the official pages we read
+- **Official:** [https://www.speechmatics.com/pricing](https://www.speechmatics.com/pricing)
+- **Checked:** 2026-12-21
+
+### Upstage (Solar models)
+
+- **What you get:** Every agent includes 10 free runs to test with real documents
+- **Limits:** Free runs come without a credit card; prepaid plans get a +10% bonus and default Tier 1 rate limits
+- **Card:** No credit card required
+- **Phone:** Not stated on the official pages we read
+- **Official:** [https://www.upstage.ai/pricing](https://www.upstage.ai/pricing)
+- **Checked:** 2026-12-21
 
 ## Trials and one-time credits
 
