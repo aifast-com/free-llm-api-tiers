@@ -1,6 +1,6 @@
 # Free AI API tiers and free LLM credits, checked against official pages
 
-Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-21. Limits change at any time, so open the official page before you rely on one.
+Every entry below was read on the vendor's own pages. "Not stated" means the pages we read do not say; we do not guess. Latest check: 2026-12-23. Limits change at any time, so open the official page before you rely on one.
 
 Only official free tiers, trials and self-hosting: no shared keys, shared accounts, bulk sign-ups or limit bypasses.
 
@@ -100,16 +100,6 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Official:** [https://ollama.com/pricing](https://ollama.com/pricing)
 - **Checked:** 2026-12-17
 
-### SambaNova Cloud
-
-- **What you get:** A Free Tier on accounts with no payment method linked
-- **Limits:** Free-tier table rows (official page): gpt-oss-120b 20 20 200000 (same shape for the second free-tier model)
-- **Card:** Not needed: the Free Tier applies when no payment method is linked
-- **Phone:** Not stated on the official pages we read
-- **Watch out:** All models are preview models for evaluation and experimentation, not production, and may be removed at short notice
-- **Official:** [https://docs.sambanova.ai/docs/en/models/rate-limits](https://docs.sambanova.ai/docs/en/models/rate-limits)
-- **Checked:** 2026-12-17
-
 ### Vercel AI Gateway
 
 - **What you get:** $5 of AI Gateway credit included every month on the free tier
@@ -138,7 +128,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Watch out:** You are auto-charged monthly for usage beyond the credits; set a spend budget
 - **Official:** [https://modal.com/pricing](https://modal.com/pricing)
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-23
 
 ### AssemblyAI (speech-to-text)
 
@@ -275,7 +265,8 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 
 ## On many old lists, but retired or not free for API use
 
-- **Mistral:** Free mode has no API usage. You can create API keys, but model requests fail until you enable pay-as-you-go with prepaid credits or move to a plan that includes API usage: Pro or Team. ([source](https://docs.mistral.ai/admin/billing-usage/usage-limits), checked 2026-12-17)
+- **SambaNova Cloud:** SambaNova: the mnfst PR was closed by SebConejo — fresh no-card account live-tests against api.sambanova.ai return PAYMENT\_METHOD\_REQUIRED. The no-card free-tier claim fails the gateway rule; submissions paused until a verified no-card tier exists. ([source](https://docs.sambanova.ai/docs/en/models/rate-limits), checked 2026-12-17)
+- **Mistral:** Free mode has no API usage. You can create API keys, but model requests fail until you enable pay-as-you-go with prepaid credits or move to a plan that includes API usage: Pro or Team. ([source](https://docs.mistral.ai/admin/billing-usage/usage-limits), checked 2026-12-23)
 - **Together AI:** No free trial: a minimum $15 credit purchase is required. ([source](https://docs.together.ai/docs/administration/credits), checked 2026-12-17)
 - **Chutes:** Prepaid balance: add credits in Billing and pay per request; no free tier listed. ([source](https://chutes.ai/pricing), checked 2026-12-17)
 - **Hugging Face Inference Providers:** Monthly credits for free users: None. Buy credits or upgrade to PRO. ([source](https://huggingface.co/docs/inference-providers/pricing), checked 2026-12-17)
@@ -438,5 +429,37 @@ Gemini API changelog, December 8, 2026: Google AI Studio launched a Managed Agen
 - **Official page:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
 - **The page says:** “Launched the Managed Agents Dashboard (Observe \> Agents) to observe, configure, trigger, and debug API-deployed Gemini Managed Agents per Google Cloud project” / “Inspect multi-turn Interactions (including tool calls and token usage), edit Configuration inline, manage Cron and Webhook Triggers (and run scheduled triggers on demand), browse /workspace files in Files & environment, and verify outbound allowlists and bound credentials in Network & credentials” / “December 8, 2026 {\#12-08-2026}”
 - **Checked:** 2026-12-18
+
+### OpenRouter: free models 50 req/day, 1000 with 10+ credits
+
+OpenRouter FAQ: free-model rate limits depend on purchased credits — without a purchase, free models are limited to 50 API requests per day total; having purchased at least 10 credits raises the free-model limit to 1000 requests per day. The Free Models Router (openrouter/free) picks a free model automatically.
+
+- **Official page:** [https://openrouter.ai/docs/faq](https://openrouter.ai/docs/faq)
+- **The page says:** “These models have low rate limits (50 requests per day total) and are usually not suitable for production use.” / “If you have purchased at least 10 credits, your free model rate limit will be 1000 requests per day.” / “You can also use the Free Models Router (openrouter/free) to automatically select a free model for your requests.”
+- **Checked:** 2026-12-23
+
+### Cerebras: $5 free credits for new accounts (30 days)
+
+Cerebras rate-limits doc: new accounts receive $5 in free credits after adding a verified payment method; the credits expire 30 days after they are granted and work across all public models, with a separate Free Trial limit table while the credits last.
+
+- **Official page:** [https://inference-docs.cerebras.ai/support/rate-limits](https://inference-docs.cerebras.ai/support/rate-limits)
+- **The page says:** “New accounts receive $5 in free credits after adding a verified payment method. These credits expire 30 days after they're granted and can be used across all public models” / “These limits apply while you use the $5 in Free Trial credits.”
+- **Checked:** 2026-12-23
+
+### Groq: published Free Plan limit table (RPM/RPD/TPM)
+
+Groq's rate-limits doc publishes per-model Free Plan limits (RPM, requests per day, TPM, tokens per day) alongside Developer Plan limits — e.g. the canopylabs speech models list 10 RPM / 100 RPD on the free plan; limits are measured in RPM, RPD, TPM, TPD plus audio-seconds buckets for speech models.
+
+- **Official page:** [https://console.groq.com/docs/rate-limits](https://console.groq.com/docs/rate-limits)
+- **The page says:** “Free Plan Limits Developer Plan Limits” / “Rate limits are measured in: RPM: Requests per minute RPD: Requests per day TPM: Tokens per minute TPD: Tokens per day” / “canopylabs/orpheus-arabic-saudi 10 100 1.2K 3.6K”
+- **Checked:** 2026-12-23
+
+### Mistral: Free mode is the default for new accounts
+
+Mistral subscriptions doc: available plans are Free mode, Pro, Max, Team and Enterprise; Free mode is the default state for new accounts, and paid plans add seats, features and included monthly usage.
+
+- **Official page:** [https://docs.mistral.ai/admin/billing-usage/subscriptions](https://docs.mistral.ai/admin/billing-usage/subscriptions)
+- **The page says:** “Available plans include Free mode, Pro, Max, Team, and Enterprise. Free mode is the default state for new accounts. Paid plans add seats, features, and included monthly usage.”
+- **Checked:** 2026-12-23
 
 Corrections and updates: [join the channel](https://t.me/+NIpC1LxUO6xjMTQ1)
