@@ -108,7 +108,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **Phone:** Not stated on the official pages we read
 - **Watch out:** Buying credits moves your team to the paid tier
 - **Official:** [https://vercel.com/docs/ai-gateway/pricing](https://vercel.com/docs/ai-gateway/pricing)
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-24
 
 ### Voyage AI (embeddings and rerank)
 
@@ -171,11 +171,12 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 ### Jina Reader (URL -\> LLM text)
 
 - **What you get:** Every new API key comes with 10M free tokens
-- **Limits:** Free key: 100 RPM, 100K TPM per key; IP-based limit of 10,000 requests per 60 seconds
+- **Limits:** Reader (r.jina.ai): 500 RPM with a free key, 20 RPM without a key; IP-based limit of 10,000 requests per 60 seconds
 - **Card:** Not stated on the official pages we read
 - **Phone:** Not stated on the official pages we read
+- **Watch out:** The free 10M tokens are for non-commercial use only (CC-BY-NC)
 - **Official:** [https://jina.ai/reader](https://jina.ai/reader)
-- **Checked:** 2026-12-21
+- **Checked:** 2026-12-24
 
 ### Tavily (search API for agents)
 
@@ -274,7 +275,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 - **xAI (Grok API):** Prepaid credits: auto top-up charges $25 when the available balance falls below $10; monthly invoiced billing is disabled by default; prepaid purchases currently go through Guest Checkout due to regulatory requirements. ([source](https://docs.grok.com/console/billing), checked 2026-12-17)
 - **DeepSeek:** No free tier listed: DeepSeek charges per token; off-peak rates are half of the peak rates (peak hours 01:00 - 04:00 and 06:00 - 10:00 UTC, Monday through Friday). ([source](https://api-docs.deepseek.com/quick_start/pricing), checked 2026-12-17)
 - **Fireworks AI (serverless inference):** Serverless pay-per-token from $0.05 / 1M input tokens; cached input billed at half price or less, with no write fee; monthly spend limits and Auto Reload. ([source](https://fireworks.ai/pricing), checked 2026-12-17)
-- **DeepInfra:** No free tier listed: per-token rates, e.g. DeepSeek-V4.1-Flash-1017 at $0.20, 51% off (1024k context). ([source](https://deepinfra.com/pricing), checked 2026-12-17)
+- **DeepInfra:** No free tier listed: per-token rates, e.g. DeepSeek-V4.1-Flash-1017 at $0.098 per million input tokens (1024k context). ([source](https://deepinfra.com/pricing), checked 2026-12-24)
 
 ## Recent changes, from official changelogs
 
@@ -461,21 +462,5 @@ Mistral subscriptions doc: available plans are Free mode, Pro, Max, Team and Ent
 - **Official page:** [https://docs.mistral.ai/admin/billing-usage/subscriptions](https://docs.mistral.ai/admin/billing-usage/subscriptions)
 - **The page says:** “Available plans include Free mode, Pro, Max, Team, and Enterprise. Free mode is the default state for new accounts. Paid plans add seats, features, and included monthly usage.”
 - **Checked:** 2026-12-23
-
-### AI21: Jamba Mini $0.2/$0.4 per 1M tokens; free trial $10 for 7 days
-
-AI21 pricing page: the free trial gives $10 credits for 7 days with no credit card needed; Jamba Mini is $0.2 per 1M input tokens and $0.4 per 1M output tokens, Jamba Large is $2 per 1M input and $8 per 1M output.
-
-- **Official page:** [https://www.ai21.com/pricing/](https://www.ai21.com/pricing/)
-- **The page says:** “Pricing - Cost-Effective, Transparent Pricing for AI Products \| AI21” / “Free Trial $10 credits for 7 days. No credit card needed” / “Jamba Mini Efficient & lightweight model for a wide range of tasks $0.2 / 1M input tokens $0.4 / 1M output tokens” / “Jamba Large The most powerful and efficient long context model $2 / 1M input tokens $8 / 1M output tokens”
-- **Checked:** 2026-12-24
-
-### Chutes: prepaid credits, per-token rates, usage page
-
-Chutes pricing page: add prepaid credits and requests draw from the balance at the selected model's rate; language models list separate input and output prices per million tokens, and the usage page shows requests, token totals and metered spend.
-
-- **Official page:** [https://chutes.ai/pricing](https://chutes.ai/pricing)
-- **The page says:** “Add prepaid credits and pay the selected model's rate as you make requests.” / “Language models list separate input and output prices per million tokens.” / “Your usage page shows requests, token totals and metered spend.”
-- **Checked:** 2026-12-24
 
 Corrections and updates: [join the channel](https://t.me/+NIpC1LxUO6xjMTQ1)
