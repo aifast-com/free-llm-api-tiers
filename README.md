@@ -266,7 +266,7 @@ We re-check weekly and post changes in our Telegram channel: [Free LLM API](http
 
 ## On many old lists, but retired or not free for API use
 
-- **SambaNova Cloud:** SambaNova: the mnfst PR was closed by SebConejo — fresh no-card account live-tests against api.sambanova.ai return PAYMENT\_METHOD\_REQUIRED. The no-card free-tier claim fails the gateway rule; submissions paused until a verified no-card tier exists. ([source](https://docs.sambanova.ai/docs/en/models/rate-limits), checked 2026-12-17)
+- **SambaNova Cloud:** The docs still list a Free Tier for accounts with no payment method, but the maintainer of a public free-API list reported on December 22, 2026 that a new account without a card got error 402 (PAYMENT\_METHOD\_REQUIRED) on two models. We have not tested it ourselves, so we no longer list it as free. ([source](https://docs.sambanova.ai/docs/en/models/rate-limits), checked 2026-12-24)
 - **Mistral:** Free mode has no API usage. You can create API keys, but model requests fail until you enable pay-as-you-go with prepaid credits or move to a plan that includes API usage: Pro or Team. ([source](https://docs.mistral.ai/admin/billing-usage/usage-limits), checked 2026-12-23)
 - **Together AI:** No free trial: a minimum $15 credit purchase is required. ([source](https://docs.together.ai/docs/administration/credits), checked 2026-12-17)
 - **Chutes:** Prepaid balance: add credits in Billing and pay per request; no free tier listed. ([source](https://chutes.ai/pricing), checked 2026-12-17)
